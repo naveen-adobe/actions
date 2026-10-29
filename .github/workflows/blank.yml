@@ -7,4 +7,4 @@ jobs:
       - name: hostname
       - run: echo "Hostname: $(hostname)"
       - name: get date
-      - run: date
+      - run: "date"

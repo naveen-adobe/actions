@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: hostname
-      - run: echo "Hostname: $(hostname)"
+        run: |
+          echo "Hostname: $(hostname)"
       - name: get date
-      - run: "date"
+        run: date

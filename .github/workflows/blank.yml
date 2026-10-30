@@ -1,0 +1,11 @@
+name: first-ci
+on: workflow_dispatch
+jobs:
+  firstjob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hostname
+        run: |
+          echo "Hostname: $(hostname)"
+      - name: get date
+        run: date

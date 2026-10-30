@@ -9,3 +9,5 @@ jobs:
           echo "Hostname: $(hostname)"
       - name: get date
         run: date
+      - name: os
+        run: cat /etc/os-release

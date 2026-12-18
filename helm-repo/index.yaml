@@ -3,7 +3,17 @@ entries:
   nginx:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-18T18:46:38.9351401+05:30"
+    created: "2026-12-18T19:03:04.4405451+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 70698447c35713128743d275f8833c425a71c862e2f37d0c9e957473bb8125b1
+    name: nginx
+    type: application
+    urls:
+    - https://naveen-adobe.github.io/actions/helm-repo/nginx-0.1.3.tgz
+    version: 0.1.3
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-18T19:03:04.4405451+05:30"
     description: A Helm chart for Kubernetes
     digest: a5f5fe44bc30da4a277115f4651944de9295d4928e5bfec85263602d1add0ff6
     name: nginx
@@ -13,7 +23,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-18T18:46:38.9351401+05:30"
+    created: "2026-12-18T19:03:04.4405451+05:30"
     description: A Helm chart for Kubernetes
     digest: 95dd11e7c8a9f002744d24c82077db6d543e6417bb83d2f452c3a471d1be5101
     name: nginx
@@ -23,7 +33,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-18T18:46:38.9346063+05:30"
+    created: "2026-12-18T19:03:04.4400406+05:30"
     description: A Helm chart for Kubernetes
     digest: cdfa02a4cb66d09d71b8be4baf26ee2c19257f15b0dfd0328574c90fa96781e7
     name: nginx
@@ -31,4 +41,4 @@ entries:
     urls:
     - https://naveen-adobe.github.io/actions/helm-repo/nginx-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T18:46:38.9346063+05:30"
+generated: "2026-12-18T19:03:04.4400406+05:30"

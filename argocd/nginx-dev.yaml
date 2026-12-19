@@ -1,0 +1,36 @@
+
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: nginx-dev
+  namespace: argocd
+
+spec:
+  project: default
+
+  sources:
+    # Helm chart source
+    - repoURL: https://naveen-adobe.github.io/actions/helm-repo/
+      chart: nginx
+      targetRevision: 0.1.3
+      helm:
+        releaseName: nginx-dev
+        valueFiles:
+          - $values/environments/dev/values.yaml
+
+    # Environment values from main branch
+    - repoURL: https://github.com/naveen-adobe/actions.git
+      targetRevision: main
+      ref: values
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: nginx-dev
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+
